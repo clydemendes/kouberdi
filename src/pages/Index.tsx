@@ -21,7 +21,7 @@ const Index = () => {
             Next Drop
           </p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-glow">
-            June 12, 2026
+            Winter 2026
           </h1>
         </div>
         
